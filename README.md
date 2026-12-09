@@ -12,6 +12,7 @@ L'énoncé est dans [exercices.md](exercices.md).
 | `modeles.py` | décrit les 7 tables : une classe Python = une table |
 | `charger.py` | crée `chinook.db` et la remplit avec les CSV (à lancer une fois) |
 | `questions.py` | les 12 questions, une fonction par question, et l'affichage des résultats |
+| `resultats.txt` | les réponses obtenues en lançant `python questions.py` |
 
 ```
 CSV  →  charger.py  →  chinook.db  →  questions.py  →  réponses

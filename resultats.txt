@@ -1,0 +1,164 @@
+
+1. Artistes par ordre alphabétique (les 10 premiers sur 275 )
+   A Cor Do Som
+   AC/DC
+   Aaron Copland & London Symphony Orchestra
+   Aaron Goldberg
+   Academy of St. Martin in the Fields & Sir Neville Marriner
+   Academy of St. Martin in the Fields Chamber Ensemble & Sir Neville Marriner
+   Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair
+   Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart
+   Academy of St. Martin in the Fields, Sir Neville Marriner & William Bennett
+   Accept
+
+2. Artistes commençant par A
+   A Cor Do Som
+   AC/DC
+   Aaron Copland & London Symphony Orchestra
+   Aaron Goldberg
+   Academy of St. Martin in the Fields & Sir Neville Marriner
+   Academy of St. Martin in the Fields Chamber Ensemble & Sir Neville Marriner
+   Academy of St. Martin in the Fields, John Birch, Sir Neville Marriner & Sylvia McNair
+   Academy of St. Martin in the Fields, Sir Neville Marriner & Thurston Dart
+   Academy of St. Martin in the Fields, Sir Neville Marriner & William Bennett
+   Accept
+   Adrian Leaper & Doreen de Feis
+   Aerosmith
+   Aerosmith & Sierra Leone's Refugee Allstars
+   Aisha Duo
+   Alanis Morissette
+   Alberto Turco & Nova Schola Gregoriana
+   Alice In Chains
+   Amy Winehouse
+   Anne-Sophie Mutter, Herbert Von Karajan & Wiener Philharmoniker
+   Antal Doráti & London Symphony Orchestra
+   Antônio Carlos Jobim
+   Apocalyptica
+   Aquaman
+   Audioslave
+   Avril Lavigne
+   Azymuth
+
+3. Les 10 morceaux les plus longs
+    88.12 min  Occupation / Precipice
+    84.81 min  Through a Looking Glass
+    49.34 min  Greetings from Earth, Pt. 1
+    49.28 min  The Man With Nine Lives
+    49.27 min  Battlestar Galactica, Pt. 2
+    49.21 min  Battlestar Galactica, Pt. 1
+    48.93 min  Murder On the Rising Star
+    48.80 min  Battlestar Galactica, Pt. 3
+    48.79 min  Take the Celestra
+    48.78 min  Fire In Space
+
+4. Nombre de morceaux par genre
+    1297  Rock
+     579  Latin
+     374  Metal
+     332  Alternative & Punk
+     130  Jazz
+      93  TV Shows
+      81  Blues
+      74  Classical
+      64  Drama
+      61  R&B/Soul
+      58  Reggae
+      48  Pop
+      43  Soundtrack
+      40  Alternative
+      35  Hip Hop/Rap
+      30  Electronica/Dance
+      28  World
+      28  Heavy Metal
+      26  Sci Fi & Fantasy
+      24  Easy Listening
+      17  Comedy
+      15  Bossa Nova
+      13  Science Fiction
+      12  Rock And Roll
+       1  Opera
+
+5. Durée moyenne d'un morceau
+   6.56 min
+
+6. Albums de Queen
+   Greatest Hits II
+   Greatest Hits I
+   News Of The World
+
+7. Les 10 artistes avec le plus d'albums
+    21  Iron Maiden
+    14  Led Zeppelin
+    11  Deep Purple
+    10  U2
+    10  Metallica
+     6  Ozzy Osbourne
+     5  Pearl Jam
+     4  Van Halen
+     4  Lost
+     4  Foo Fighters
+
+8. Les 5 albums les plus longs
+    1177.8 min  Lost, Season 3
+    1170.2 min  Battlestar Galactica (Classic), Season 1
+    1080.9 min  Lost, Season 1
+    1054.8 min  Lost, Season 2
+     996.3 min  Heroes, Season 1
+
+9. Nombre de morceaux d'Iron Maiden
+   213
+
+10. Morceaux de la playlist Brazilian Music
+   Sozinho
+   Odara
+   A Luz De Tieta
+   Vai Passar
+   Bye, Bye Brasil
+   A Banda
+   Garota De Ipanema
+   Tarde Em Itapoã
+   Grito De Alerta
+   O Que É O Que É ?
+   Voce e Linda
+   Sampa
+   Malandragem
+   Admirável Gado Novo
+   Meu Bem-Querer
+   Esquinas
+   Samurai
+   Açai
+   Sina
+   O Bêbado e a Equilibrista
+   Fascinação
+   Madalena
+   Palco (Live)
+   Quanta (Live)
+   A Novidade (Live)
+   A Novidade
+   Selassiê
+   Filho Maravilha
+   Taj Mahal
+   Coração De Estudante
+   Nos Bailes Da Vida
+   Maria, Maria
+   Chocolate
+   Azul Da Cor Do Mar
+   O Descobridor Dos Sete Mares
+   Não Vou Ficar
+   Gostava Tanto De Você
+   Você
+   Não Quero Dinheiro
+
+11. Les 5 genres qui rapportent le plus
+    826.65 €  Rock
+    382.14 €  Latin
+    261.36 €  Metal
+    241.56 €  Alternative & Punk
+     93.53 €  TV Shows
+
+12. Les 5 artistes qui rapportent le plus
+    138.60 €  Iron Maiden
+    105.93 €  U2
+     90.09 €  Metallica
+     86.13 €  Led Zeppelin
+     81.59 €  Lost
